@@ -185,7 +185,7 @@ body {
 
 .container .box:nth-child(2):after {
 
-  background: linear-gradient(315deg, #C71585, #DDA0DD)
+  background: linear-gradient(315deg, #C71585, green )
 
 }
 
